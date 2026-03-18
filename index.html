@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title> | Portfolio</title>
+<link rel="stylesheet" href="style.css">
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Segoe UI, sans-serif;
+}
+
+body{
+  background:#0f172a;
+  color:#e2e8f0;
+  scroll-behavior:smooth;
+}
+
+/* ================= HERO ================= */
+.hero{
+  background:linear-gradient(135deg,#1e293b,#0f172a);
+  padding:120px 20px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:120px;
+  flex-wrap:wrap;
+}
+
+.hero-text h1{
+  font-size:70px;
+  font-weight:bold;
+  background:linear-gradient(to right,#38bdf8,#a78bfa);
+  -webkit-background-clip:text;
+  color:transparent;
+  margin-bottom:15px;
+}
+
+.hero-text p{
+  font-size:24px;
+  color:#94a3b8;
+}
+
+/* PROFILE IMAGE */
+.hero img{
+  width:150px;
+  height:150px;
+  border-radius:50%;
+  object-fit:cover;
+  border:6px solid #38bdf8;
+  box-shadow:0 0 40px rgba(56,189,248,0.6);
+}
+
+/* ================= NAVBAR ================= */
+nav{
+  background:#1e293b;
+  padding:18px;
+  display:flex;
+  justify-content:center;
+  gap:40px;
+  position:sticky;
+  top:0;
+  z-index:1000;
+}
+
+nav a{
+  color:#cbd5e1;
+  text-decoration:none;
+  font-weight:bold;
+  font-size:18px;
+  transition:0.3s;
+}
+
+nav a:hover{
+  color:#38bdf8;
+}
+
+/* ================= SECTIONS ================= */
+section{
+  max-width:1000px;
+  margin:60px auto;
+  padding:40px;
+  border-radius:20px;
+  background:rgba(255,255,255,0.05);
+  backdrop-filter:blur(10px);
+  box-shadow:0 8px 30px rgba(0,0,0,0.3);
+}
+
+section h2{
+  margin-bottom:20px;
+  font-size:34px;
+  color:#38bdf8;
+}
+
+section p{
+  font-size:18px;
+  line-height:1.7;
+  color:#cbd5e1;
+}
+
+/* ================= SKILLS ================= */
+.skills{
+  display:flex;
+  flex-wrap:wrap;
+  gap:15px;
+  margin-top:20px;
+}
+
+.skill{
+  background:linear-gradient(45deg,#38bdf8,#a78bfa);
+  padding:12px 22px;
+  border-radius:25px;
+  font-weight:bold;
+  color:white;
+  transition:0.3s;
+}
+
+.skill:hover{
+  transform:scale(1.1);
+}
+
+/* ================= FOOTER ================= */
+footer{
+  background:#1e293b;
+  color:#94a3b8;
+  text-align:center;
+  padding:20px;
+  margin-top:50px;
+}
+
+/* ================= RESPONSIVE ================= */
+@media(max-width:768px){
+  .hero{
+    flex-direction:column;
+    text-align:center;
+    gap:40px;
+  }
+  .hero-text h1{
+    font-size:42px;
+  }
+  .hero-text p{
+    font-size:18px;
+  }
+  .hero img{
+    width:150px;
+    height:150px;
+  }
+}
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-text">
+    <h1>K.Manikanta Reddy</h1>
+    <p>B.Tech CSE | Web Developer | Tech Enthusiast</p>
+    <p>KICHANNAGARI MANIKANTA REDDY</p>
+  </div>
+  <img src="images/img.jpeg" alt="Profile Photo">
+</div>
+
+<!-- NAVBAR -->
+<nav>
+  <a href="#about">About</a>
+  <a href="#education">Education</a>
+  <a href="#skills">Skills</a>
+  <a href="#projects">Projects</a>
+  <a href="#hobbies">Hobbies</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<!-- ABOUT -->
+<section id="about">
+  <h2>About Me</h2>
+  <p>
+    I am a passionate Computer Science student who enjoys building modern websites and learning new technologies.
+    I focus on improving my problem-solving skills and creating clean, responsive designs.
+  </p>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+  <h2>Education</h2>
+  <p><strong>B.Tech in Computer Science and Engineering</strong></p>
+  <p>KLH University</p>
+  <p>2025 - 2029</p>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <h2>Technical Skills</h2>
+  <div class="skills">
+    <div class="skill">HTML</div>
+    <div class="skill">CSS</div>
+    <div class="skill">JavaScript</div>
+    <div class="skill">Java</div>
+    <div class="skill">Python</div>
+    <div class="skill">Data Structures</div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <h2>My Projects</h2>
+  <details>
+    <summary>HTML & CSS Projects</summary>
+    <ul>
+      <li><a href="../navtag/index.html">Web Sources</a></li>
+      <li><a href="../container.html/index.html">Container</a></li>
+      <li><a href="../timetable/index.html">TimeTable</a></li>
+      <li><a href="../table/index.html">Table</a></li>
+      <li><a href="../listandunlist/index.html">List and Unlist</a></li>
+      <li><a href="../personal/index.html">Personal</a></li>
+      <li><a href="../mediatags/index.html">Krishna</a></li>
+      <li><a href="../Project/index.html">Bootstrap</a></li>
+    </ul>
+  </details>
+
+  <details>
+    <summary>JavaScript Projects</summary>
+    <ul>
+      <li><a href="../JavaScript/agecalculator.html">Age Calculator</a></li>
+      <li><a href="../JavaScript/colorchange.html">Color Page</a></li>
+      <li><a href="../JavaScript/counter.html">Counter</a></li>
+      <li><a href="../JavaScript/loginpage.html">Login Page</a></li>
+    </ul>
+  </details>
+</section>
+
+<!-- HOBBIES -->
+<section id="hobbies">
+  <h2>Hobbies</h2>
+  <p>🏏 Playing Sports</p>
+  <p>💻 Coding</p>
+  <p>🎮 Gaming</p>
+  <p>🎵 Listening to Music</p>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <h2>Contact</h2>
+  <p>Email: manikantareddy@gmail.com</p>
+  <p>Phone: +91 7989191272</p>
+  <p>Location: Shamshabad, Telangana, India</p>
+</section>
+
+<footer>
+  © 2026 K.Manikanta Reddy | Portfolio
+</footer>
+
+</body>
+</html>
